@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Simple Teleprompter',
         short_name: 'Teleprompter',
         description:
-          '原稿を大きくスクロールするカンペ。無料・広告なし・ログイン不要・オフライン。A teleprompter with big type and auto-scroll. Free, no ads, no login, offline.',
-        lang: 'ja',
+          'A teleprompter with big type and auto-scroll. Free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#0E7490',
         background_color: '#F2FBFD',
         display: 'standalone',

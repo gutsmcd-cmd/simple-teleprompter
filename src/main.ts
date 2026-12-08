@@ -15,7 +15,7 @@ interface State {
   mirror: boolean;
 }
 
-let state: State = { lang: 'ja', scripts: [], fontSize: 52, speed: 40, mirror: false };
+let state: State = { lang: 'en', scripts: [], fontSize: 52, speed: 40, mirror: false };
 let t: Dict = dicts.ja;
 let view: 'list' | 'edit' | 'play' = 'list';
 let currentId: string | null = null;
@@ -51,7 +51,7 @@ function normalize(raw: unknown): State {
   const fontSize = typeof o.fontSize === 'number' ? clamp(o.fontSize, 28, 120) : 52;
   const speed = typeof o.speed === 'number' ? clamp(o.speed, 10, 180) : 40;
   return {
-    lang: isLang(o.lang) ? o.lang : 'ja',
+    lang: isLang(o.lang) ? o.lang : 'en',
     scripts,
     fontSize,
     speed,
@@ -428,7 +428,7 @@ async function boot(): Promise<void> {
   await askPersist();
   try { state = normalize(await idbLoad(DB)); }
   catch {
-    state = { lang: 'ja', scripts: [], fontSize: 52, speed: 40, mirror: false };
+    state = { lang: 'en', scripts: [], fontSize: 52, speed: 40, mirror: false };
     showSaveBanner();
   }
   t = dicts[state.lang];
