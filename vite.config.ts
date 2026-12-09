@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/yomiage-ita/',
+        id: '/simple-teleprompter/',
         name: 'Simple Teleprompter',
         short_name: 'Teleprompter',
         description:
